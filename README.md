@@ -77,7 +77,7 @@ All rectifier outputs contain a considerable amount of ripple in addition to the
 
 ### Full wave bridge rectifier with filter
 
-<img width="1599" height="414" alt="half with" src="https://github.com/user-attachments/assets/ed5fd619-a5ba-47f0-aa0f-b0ceebb4de1a" />
+<img width="681" height="291" alt="full without" src="https://github.com/user-attachments/assets/2f09604f-368e-4e30-a43f-8f4eaa88c913" />
 
 
 
